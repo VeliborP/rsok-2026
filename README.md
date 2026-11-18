@@ -1,5 +1,5 @@
-# ais-2026
-Arhitektura informacionih sistema 2026
+# rsok-2026
+Razvoj softvera otovorenog koda 2026
 ---
 - Potrebni alati i razvojna okruzenja za rad na demo projektu
 
