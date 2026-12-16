@@ -55,3 +55,4 @@ nunit-*.xml
 
 src/.vs
 /src/WebShop.MVC/wwwroot/uploads
+/src/WebShop.DB/Import Schema Logs
