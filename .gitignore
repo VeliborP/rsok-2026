@@ -56,3 +56,5 @@ nunit-*.xml
 src/.vs
 /src/WebShop.MVC/wwwroot/uploads
 /src/WebShop.DB/Import Schema Logs
+src/WebShop.DB/WebShop.DB.jfm
+src/WebShop.DB/WebShop.DB.dbmdl
